@@ -1,0 +1,6 @@
+# 講座の教材（案件2のお手本記事）は公開しない
+sample_article_case2.txt
+
+# 秘密情報・Macのファイル
+.env
+.DS_Store
